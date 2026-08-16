@@ -1,0 +1,57 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color:rgb(33, 0, 0);
+}
+
+
+
+h1{
+   
+  font-size: 50px;
+  text-align: center;
+   color: blue;
+  font-family: Arial, sans-serif;
+
+}
+.container{
+    padding: 50px;
+    margin: 50px;
+    width: 300px;
+    border-radius: 20px;
+    box-sizing: border-box;
+    box-shadow: 100px;
+    width: 600px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  transition: 0.3s;
+
+
+}
+
+
+.input{
+ width: 100%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  box-sizing: border-box;
+  border: 2px solid #ccc;
+  border-radius: 4px;   
+}
+
+.button{
+ background-color: #007bff; /* Button ka rang */
+  color: white;              /* Likhai ka rang */
+  padding: 10px 20px;        /* Andar ki jaga */
+  border: none;              /* Purana border khatam */
+  border-radius: 20px;        /* Konay gol karna */
+  font-size: 16px;           /* Font ka size */
+  cursor: pointer;           /* Mouse le jane par hath ka nishan */
+}
+.button:hover {
+  background-color: #ff0000; 
+}
